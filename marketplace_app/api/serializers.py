@@ -12,7 +12,6 @@ class ProfileSerializer(serializers.ModelSerializer):
         fields = [
             "id",
             "user",
-            "username",
             "first_name",
             "last_name",
             "file",
